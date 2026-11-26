@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css"/>
+        <link rel="icon" href="icon.ico"/>
+        <title>FOOL</title>
+    </head>
+    <body>
+       <div class="main">
+         <img class="custom-pic" src="https://tse2.mm.bing.net/th/id/OIP.PcBqAPvrrytbOkdL8IziPwAAAA?r=0&pid=ImgDet&w=199&h=199&c=7&dpr=1.3&o=7&rm=3">
+       </div>
+        <a href="index.html">
+        <button class="button_trick">back</button>
+        </a>
+        <p>the ACUTUAL back button</p>
+            <footer class="hc-custom-footer">
+                <div class="footer-container">
+                    <div class="footer-socials">
+                       <a href="index.html">Home</a>
+                       <a href="404.html">404 page</a>
+                       <a href="priv_policy.html">privacy policy</a>
+                       <p>© 2026 Made by Shabi. Handcrafted for Hack Club.</p>
+                    </div>   
+                </div>
+            </footer>
+            <script>
+  const prankBtn = document.querySelector(".button_trick");
+  const prankLink = prankBtn.parentElement;
+  let dodgeCount = 0;
+
+  const funnyTexts = [
+    "Catch me you dumb",
+    "you littel turtel",
+    "Last time",
+    "Ok, i know you cant"
+  ];
+  prankBtn.addEventListener("mouseover", dodgeButton);
+  prankLink.addEventListener("click", function (e) {
+    if (dodgeCount < 3) {
+      e.preventDefault();
+      dodgeButton();
+    }
+  });
+
+  function dodgeButton() {
+    if (dodgeCount < 3) {
+      const randomX = Math.floor(Math.random() * 180) - 90;
+      const randomY = Math.floor(Math.random() * 90) - 45;  
+
+      prankBtn.style.transform = `translate(${randomX}px, ${randomY}px) rotate(${randomX / 15}deg)`;
+      prankBtn.innerText = funnyTexts[dodgeCount];
+      dodgeCount++;
+    } else {
+      prankBtn.style.transform = "translate(0, 0) rotate(0deg)";
+      prankBtn.innerText = funnyTexts[3];
+    }
+  }
+</script>
+    </body>
+</html>
