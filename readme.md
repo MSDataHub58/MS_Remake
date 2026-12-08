@@ -1,13 +1,13 @@
 # MS_Remake 
 
-A fun, cheeky personal portfolio & prank website built in the spirit of **Hack Club** — featuring a dark dot-grid theme, responsive cards, a dodging troll button, and a multi-page clickbait trap.
+This web portfolio is remake of [Swirl_website](https://ophidianp.github.io/swirl_website/).
 
 ## Features
 
-- **Hack Club Aesthetic:** In web we use the dark theme of hack club (`#17171d`), warm cream typography, coral-pink accents (`#ff5c72`), dot-grid backdrop, and the classic Orpheus flag badge.
+- **Hack Club theme:** The theme is inspired by [Hack Club](https://hackclub.com/) .
 - **About & Interests:** In about section some fav hobbysss.
-- **Jokes and Pranks:** Add some jokes and pranks.
-- **Responsive Design:** Cleanly adapts to desktop, tablet, and mobile screens.
+- **Jokes and Pranks:** Added some jokes and pranks.
+- **Responsive Design:** Run smoothly in mobile and laptop.
 
 ## Project Structure
 
@@ -25,9 +25,9 @@ MS_Remake/
 
 ##  Built With
 
-- **HTML5** — Semantic multi-page layout
-- **CSS3** — CSS variables, dot-grid background, hover transitions, and media queries
-- **JavaScript** — Interactive button-dodging prank logic
+- **HTML5**
+- **CSS3** 
+- **JavaScript**
 
 ##  Running Locally
 
@@ -39,8 +39,9 @@ MS_Remake/
 
 ##  Author
 
-**Saad Khursheed (Shabi)**  
-- GitHub: [@MSDataHub58](https://github.com/MSDataHub58)  
-- Location: Islamabad, Pakistan  
+**M Saad (Shabi)**  
+- GitHub: [@MSDataHub58](https://github.com/MSDataHub58)
 
----
+
+**The real repo of my remake project**
+- [This is the repo of real one.](https://github.com/ophidianp/swirl_website)
